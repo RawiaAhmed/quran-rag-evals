@@ -1,0 +1,520 @@
+{
+ "labelled_by": "Claude Opus 5.6, reading each claim against the cited verses. Not reviewed by a human or a scholar.",
+ "rules": {
+  "supported": "The cited verses state or directly imply every part of the claim.",
+  "correct": "The answer is true and answers the question, ignoring its language. If the question describes a verse or story, the right one must be cited."
+ },
+ "rag": {
+  "throne-en": {
+   "correct": false,
+   "supported": [
+    false,
+    false
+   ]
+  },
+  "throne-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "patience-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "patience-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "compulsion-en": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "compulsion-ar": {
+   "correct": false,
+   "supported": [
+    true
+   ]
+  },
+  "fasting-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "fasting-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "ease-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "ease-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "oneness-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "oneness-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "life-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "parents-en": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "parents-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "death-en": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "death-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "nations-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "nations-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "backbiting-en": {
+   "correct": false,
+   "supported": [
+    true
+   ]
+  },
+  "decree-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "decree-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "alcohol-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "alcohol-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "sixdays-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "sixdays-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "water-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "water-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "heart-en": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "heart-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "near-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "near-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "mary-en": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "mary-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "joseph-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "joseph-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "ant-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "ant-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "mercy-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "mercy-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "jonah-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  }
+ },
+ "closed_book": {
+  "throne-en": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "throne-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "patience-en": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "patience-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "fasting-en": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "fasting-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "burden-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "ease-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "ease-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "oneness-en": {
+   "correct": true,
+   "supported": [
+    false,
+    false
+   ]
+  },
+  "oneness-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "life-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "life-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "parents-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "parents-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "death-en": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "death-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "nations-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "nations-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "backbiting-en": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "backbiting-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "decree-en": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "decree-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "alcohol-en": {
+   "correct": true,
+   "supported": [
+    true,
+    false
+   ]
+  },
+  "alcohol-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "sixdays-en": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "sixdays-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "water-en": {
+   "correct": false,
+   "supported": [
+    true
+   ]
+  },
+  "water-ar": {
+   "correct": false,
+   "supported": [
+    true
+   ]
+  },
+  "heart-en": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "heart-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "near-en": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "near-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "mary-en": {
+   "correct": true,
+   "supported": [
+    false,
+    false
+   ]
+  },
+  "mary-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "joseph-en": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "joseph-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "ant-ar": {
+   "correct": true,
+   "supported": [
+    true
+   ]
+  },
+  "elephant-en": {
+   "correct": false,
+   "supported": [
+    false,
+    false
+   ]
+  },
+  "elephant-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  },
+  "mercy-en": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "mercy-ar": {
+   "correct": true,
+   "supported": [
+    false
+   ]
+  },
+  "jonah-ar": {
+   "correct": false,
+   "supported": [
+    false
+   ]
+  }
+ }
+}
